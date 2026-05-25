@@ -5,6 +5,7 @@ import java.util.Objects;
 /** inicio do javaDOC
  *
  *
+ *
  */
 
 public class Funcionario {

@@ -2,6 +2,11 @@ package projeto.poo.ufpb;
 
 import java.util.Objects;
 
+/** inicio do javaDOC
+ *
+ *
+ */
+
 public class Funcionario {
     private String matricula;
     private String nome;

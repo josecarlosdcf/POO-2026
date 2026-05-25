@@ -8,20 +8,17 @@ public class Funcionario {
     private String cargo;
     private Double salario;
 
-    // 1. Construtor (como criamos o objeto)
+
     public Funcionario(String matricula, String nome, String cargo, Double salario) {
         this.matricula = matricula;
         this.nome = nome;
         this.cargo = cargo;
         this.salario = salario;
     }
-
-    // 2. Método extra (regra de negócio)
     public void aplicarAumento(double percentual) {
         this.salario += this.salario * (percentual / 100);
     }
 
-    // 3. Getters e Setters (para acessar e modificar os atributos privados)
     public String getMatricula() {
         return matricula;
     }
@@ -54,7 +51,6 @@ public class Funcionario {
         this.salario = salario;
     }
 
-    // 4. equals e hashCode (usando APENAS a matricula para identificar se é a mesma pessoa)
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
@@ -68,7 +64,6 @@ public class Funcionario {
         return Objects.hash(matricula);
     }
 
-    // 5. toString (como o objeto será impresso no console)
     @Override
     public String toString() {
         return "Funcionario [" +
